@@ -1,0 +1,11 @@
+.category-image {
+  width: 130px;        /* chiều rộng ảnh */
+  height: 80px;       /* chiều cao ảnh */
+  object-fit: cover;  /* cắt ảnh để vừa khung mà không méo */
+  border-radius: 8px; /* bo góc nhẹ */
+  display: block;     /* tránh khoảng trắng dưới ảnh */
+}
+.flex-grow-1 h5,
+.flex-grow-1 p {
+  color: black !important;
+}

@@ -1,0 +1,38 @@
+.items-container{
+    /* kích hoạt chế độ flexbox cho div */
+    display: flex;
+    /* khoảng cách giữa các phần tử con trong flex div  */
+    gap: 20px;
+    /* khoảng cách từ nội dung đến canh div  */
+    padding: 20px;
+    /* set chiều cào bằng màn hình trừ đi chiều cao của thanh điều hướng   */
+    height: calc(100vh - 5rem);
+    /* thiết lập tránh vỡ layout  */
+    box-sizing: border-box  ;
+    /* màu nền của div  */
+    background-color: #2c3335;
+}
+.left-column {
+    /* chia tỷ lệ 70% chiều rộng của div cha;  */
+    /* chiều cao của cột trái bằng chiều cao của div cha */
+    flex: 0.7;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+.right-column {
+    /* chia tỷ lệ 30% chiều rộng của div cha;  */
+    /* chiều cao của cột phải bằng chiều cao của div cha */     
+    flex: 0.3;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
